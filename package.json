@@ -1,6 +1,6 @@
 {
   "name": "projectoverzicht",
-  "version": "1.0.22",
+  "version": "1.0.23",
   "description": "Projectoverzicht desktop app",
   "main": "main.js",
   "scripts": {
